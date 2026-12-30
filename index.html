@@ -4,29 +4,30 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Privacy Policy — TabKeeper</title>
-  <meta name="description" content="Privacy policy for TabKeeper, a Chrome extension by AuraStudioZA. All data stays on your device.">
+  <meta name="description" content="Privacy policy for TabKeeper, a Chrome and Edge extension by AuraStudioZa. All data stays on your device.">
   <style>
     :root {
-      --bg: #efe8d8;
-      --ink: #16201b;
-      --muted: #5a6a60;
-      --line: #d2c6b0;
-      --paper: #fffaf2;
-      --accent: #0d5c42;
+      --bg: #dce4ff;
+      --ink: #0c1447;
+      --muted: #334155;
+      --line: #94a3b8;
+      --paper: #ffffff;
+      --accent: #0c1447;
+      --gold: #c9a227;
     }
 
     * { box-sizing: border-box; }
 
     body {
       margin: 0;
-      font-family: Georgia, "Times New Roman", serif;
+      font-family: "Segoe UI", Candara, sans-serif;
       font-size: 1.05rem;
       line-height: 1.65;
       color: var(--ink);
       background:
-        radial-gradient(120% 70% at 0% -10%, #dceee4 0%, transparent 50%),
-        radial-gradient(90% 60% at 110% 0%, #f2dfc8 0%, transparent 45%),
-        linear-gradient(180deg, #f5efe3 0%, var(--bg) 100%);
+        radial-gradient(120% 70% at 0% -10%, #c9d6ff 0%, transparent 50%),
+        radial-gradient(90% 60% at 110% 0%, #ffe7a3 0%, transparent 45%),
+        linear-gradient(180deg, #eef2ff 0%, var(--bg) 100%);
       min-height: 100vh;
     }
 
@@ -46,21 +47,19 @@
       font-size: 0.8rem;
       letter-spacing: 0.08em;
       text-transform: uppercase;
-      color: var(--accent);
-      font-family: system-ui, sans-serif;
-      font-weight: 600;
+      color: var(--gold);
+      font-weight: 700;
       margin: 0 0 0.5rem;
     }
 
     h1 {
       font-size: 1.85rem;
-      font-weight: 600;
+      font-weight: 700;
       margin: 0 0 0.75rem;
       line-height: 1.25;
     }
 
     .meta {
-      font-family: system-ui, sans-serif;
       font-size: 0.9rem;
       color: var(--muted);
       margin: 0;
@@ -73,12 +72,11 @@
       border: 1px solid var(--line);
       border-radius: 10px;
       padding: 1.75rem 1.5rem;
-      box-shadow: 0 2px 12px rgba(22, 32, 27, 0.06);
     }
 
     h2 {
       font-size: 1.15rem;
-      font-weight: 600;
+      font-weight: 700;
       margin: 1.75rem 0 0.6rem;
       color: var(--accent);
     }
@@ -94,53 +92,57 @@
 
     li { margin-bottom: 0.4rem; }
 
+    a { color: var(--accent); }
   </style>
 </head>
 <body>
   <div class="wrap">
     <header>
-      <p class="brand">AuraStudioZA</p>
+      <p class="brand">AuraStudioZa</p>
       <h1>Privacy Policy — TabKeeper</h1>
       <p class="meta">
         <strong>Product:</strong> TabKeeper – Tab Manager &amp; Duplicate Cleaner<br>
-        <strong>Last updated:</strong> 2026-07-14
+        <strong>Last updated:</strong> 2026-12-30
       </p>
     </header>
 
     <main>
       <h2>Summary</h2>
-      <p>TabKeeper runs entirely in your browser. It does <strong>not</strong> send your browsing data to AuraStudioZA or any third-party server. There is no account, no analytics SDK, and no remote sync in this version.</p>
+      <p>TabKeeper runs entirely in your browser. It does <strong>not</strong> send your browsing data to AuraStudioZa or any third-party server. There is no account, no analytics SDK, and no remote sync in this version.</p>
 
       <h2>Data we process (on your device only)</h2>
-      <p>TabKeeper uses Chrome’s extension APIs and <code>chrome.storage.local</code> to store:</p>
+      <p>TabKeeper uses Chrome and Edge extension APIs and <code>chrome.storage.local</code> to store:</p>
       <ul>
         <li>Tab metadata you already see in the browser (title, URL, favicon URL)</li>
+        <li>Tab-group title and colour, so a restored tab can return to its group</li>
         <li>Your settings (idle timeout, excluded domains, duplicate-matching rules)</li>
         <li>URLs you mark as “active work” (pinned)</li>
         <li>An archive list of tabs the extension closed automatically or that you chose to keep for restore</li>
       </ul>
-      <p>This information stays on your computer unless you export or back up your Chrome profile yourself.</p>
+      <p>This information stays on your computer unless you export or back up your browser profile yourself.</p>
 
       <h2>Permissions</h2>
       <ul>
         <li><strong>tabs</strong> — Read open-tab metadata, close idle or duplicate tabs, and reopen archived tabs.</li>
+        <li><strong>tabGroups</strong> — Read a tab’s group and restore that group when you reopen an archived page.</li>
         <li><strong>storage</strong> — Save settings, pins, and the archive locally.</li>
         <li><strong>alarms</strong> — Run periodic idle checks (required because Manifest V3 service workers do not stay running continuously).</li>
       </ul>
-      <p>TabKeeper does <strong>not</strong> request host permissions or access page content.</p>
+      <p>TabKeeper does <strong>not</strong> request host permissions or access page content. Favicons come from the browser tab record, or from the extension icon if a page has none.</p>
 
       <h2>What we do not do</h2>
       <ul>
         <li>We do not collect personal information for marketing.</li>
         <li>We do not sell or share browsing data.</li>
         <li>We do not transmit archive contents or pin lists over the network as part of the extension’s features.</li>
+        <li>We do not fetch favicons from a third-party favicon service.</li>
       </ul>
 
       <h2>Contact</h2>
       <p>Questions about this policy: <a href="mailto:support@aurastudioza.com">support@aurastudioza.com</a></p>
 
       <h2>Changes</h2>
-      <p>If a future version needs different data practices (for example optional sync), this policy will be updated before that change ships, and the Chrome Web Store listing will reflect it.</p>
+      <p>If a future version needs different data practices (for example optional sync), this policy will be updated before that change ships, and the Chrome Web Store and Edge Add-ons listings will reflect it.</p>
     </main>
   </div>
 </body>
